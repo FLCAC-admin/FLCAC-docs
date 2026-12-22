@@ -40,13 +40,10 @@ jobs:
       - name: Build HTML Assets
         working-directory: ./docs
         run: myst build --html
-        # run: (cd docs; myst build --html)
-      # run: |
-        #   cd ./docs/
-        #   myst build --html
-        # with:
-        #   path: './docs/'
-        # run: myst build --html
+      - name: Copy release-diff static assets
+        run: |
+          mkdir -p docs/_build/html/release-diffs
+          cp -R docs/static/release-diffs/. docs/_build/html/release-diffs/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
