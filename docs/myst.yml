@@ -17,6 +17,7 @@ project:
     - title: FLCAC Repositories
       children:
         - file: FLCAC_Repositories.md
+        - file: Release_Change_Logs.md
         - file: Data_Curation_Code_Resources.md
         - file: eLCI_FAQ.md
         - file: eLCI_Results.md
