@@ -19,7 +19,7 @@ Flow mapping is a critical step for accurate and complete {term}`LCIA <Life Cycl
 On this 'Getting Started' page you will find guidance for accessing the FEDEFL, creating project mappings to convert your existing LCA project inventories to match the FEDEFL, and using our online interface to convert your new mapping files to a JSON-LD file for importing into openLCA.
 
 :::{attention}
-These instructions are for mapping {term}`elementary flows <elementary flow>` in **openLCA**. This site does not provide resources for elementary flow mapping in other LCA softwares.
+These instructions are for mapping {term}`elementary flows <elementary flow>` in **openLCA**. This site does not provide resources for elementary flow mapping in other LCA software, although the mapping resources may still be useful.
 :::
 
 ## Download for Use
@@ -42,6 +42,29 @@ To learn more about the Federal LCA Commons click here:
 
 This section provides guidance to users interested in generating a mapping of their own dataset or existing openLCA projects to the FEDEFL. This will enable integration with the current repositories on the Federal LCA Commons that were generated using the FEDEFL.
 
+## Available Flow Mapping Files
+
+Prepared mappings are available for the following source flow lists to FEDEFL v1.4.0. Each JSON-LD zip file can be loaded directly into openLCA's flow mapping feature. The CSV files provide the same source to FEDEFL relationships for review or for use in a CSV based mapping workflow. Each unmapped flows file identifies source flows that were not mapped, these may require additional mapping depending on the use case..
+
+| Source flow list | Direct openLCA mapping | Mapping CSV | Unmapped source flows |
+| --- | --- | --- | --- |
+| openLCA v2.7.1 | [JSON-LD ZIP](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_flow_mapping.zip) | [Mapping CSV](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_mappings.csv) | [Unmapped CSV](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_unmapped_flows.csv) |
+| ecoinvent 3.12  | [JSON-LD ZIP](./resources/flowmapping/ecoinvent/ecoinvent_to_FEDEFL_flow_mappings.zip) | [Mapping CSV](./resources/flowmapping/ecoinvent/ecoinvent_3.12_to_FEDEFL_1.4_mapping.csv) | [Unmapped CSV](./resources/flowmapping/ecoinvent/ecoinvent_3.12_to_FEDEFL_1.4_unmapped_flows.csv) |
+| BAFU v1.1  | [JSON-LD ZIP](./resources/flowmapping/BAFU/BAFU_to_FEDEFL_flow_mappings.zip) | [Mapping CSV](./resources/flowmapping/BAFU/BAFU_elementary_to_FEDEFL_final_reviewed_mapping.csv) | [Unmapped CSV](./resources/flowmapping/BAFU/BAFU_to_FEDEFL_v1.4_unmapped_flows.csv) |
+
+The source flow workbooks used to create these files are available in the [flow mapping resources directory](https://github.com/FLCAC-admin/FLCAC-docs/tree/main/docs/resources/flowmapping).
+
+Before applying a mapping, verify that the source version matches the flow list used by your database. Review unmapped flows and any conversion factors rather than assuming they can be mapped without additional context.
+
+## Build Your Own Mapping
+
+If your source list or version is not covered above, create a source-specific mapping using the instructions in this page:
+
+1. Prepare a list of source elementary flows: [Preparing Source Data](#preparing-source-data).
+2. Map flowables, contexts, and units: [Mapping Flowables](#mapping-flowables), [Mapping Contexts](#mapping-contexts), and [Mapping Target Units](#mapping-target-units).
+3. Generate a CSV or JSON-LD mapping: [Using your Mapping File](#using-your-mapping-file).
+4. Check and apply it in openLCA: [Mapping a Dataset within openLCA](#mapping-a-dataset-within-openlca).
+
 ## Resources for Mapping
 
 **Mapping Template**: The mapping template file simply supplies the column headers required for you to generate a mapping file, which corresponds to the [format specifications](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). As described below in the Preparing Source Data section you will want to start with a UTF-8 encoded CSV and paste these headings into the first row.  
@@ -63,10 +86,6 @@ Multiple viable mappings can be present for a single source flow in the All Mapp
 **All contexts**: This file provides all of the available environmental contexts for FEDEFL and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes only the 'TargetFlowContext' names. This file is helpful when determining which contexts to assign for your flows.  
 
 * [Click here for All Contexts](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/FEDEFLcontexts.xlsx)
-
-**openLCA to FEDEFL flow mapping file**: GreenDelta and ERG developed a flow mapping file between the openLCA and FEDEFL flow lists. This file can be directly applied in openLCA using the openLCA flow mapping feature. Instructions on using a mapping file in openLCA can be found [here](#mapping-a-dataset-within-openlca).
-
-* [Click here for the openLCA to FEDEFL flow mapping file and the associated report](https://github.com/FLCAC-admin/FLCAC-docs/tree/main/docs/resources/flowmapping/openlca_fedefl%20flow%20mapping)
 
 ## Preparing Source Data
 
