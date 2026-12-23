@@ -44,15 +44,16 @@ This section provides guidance to users interested in generating a mapping of th
 
 ## Available Flow Mapping Files
 
-Prepared mappings are available for the following source flow lists to FEDEFL v1.4.0. Each JSON-LD zip file can be loaded directly into openLCA's flow mapping feature. The CSV files provide the same source to FEDEFL relationships for review or for use in a CSV based mapping workflow. Each unmapped flows file identifies source flows that were not mapped, these may require additional mapping depending on the use case..
+Prepared mappings are available for the following source flow lists to FEDEFL v1.4.0.
+Each JSON-LD zip file can be loaded directly into openLCA's flow mapping feature.
+The CSV files provide the same source to FEDEFL relationships for review or for use in a CSV based mapping workflow.
+Each unmapped flows file identifies source flows that were not mapped, these may require additional mapping depending on the use case.
 
 | Source flow list | Direct openLCA mapping | Mapping CSV | Unmapped source flows |
 | --- | --- | --- | --- |
-| openLCA v2.7.1 | [JSON-LD ZIP](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_flow_mapping.zip) | [Mapping CSV](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_mappings.csv) | [Unmapped CSV](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_unmapped_flows.csv) |
-| ecoinvent 3.12  | [JSON-LD ZIP](./resources/flowmapping/ecoinvent/ecoinvent_to_FEDEFL_flow_mappings.zip) | [Mapping CSV](./resources/flowmapping/ecoinvent/ecoinvent_3.12_to_FEDEFL_1.4_mapping.csv) | [Unmapped CSV](./resources/flowmapping/ecoinvent/ecoinvent_3.12_to_FEDEFL_1.4_unmapped_flows.csv) |
-| BAFU v1.1  | [JSON-LD ZIP](./resources/flowmapping/BAFU/BAFU_to_FEDEFL_flow_mappings.zip) | [Mapping CSV](./resources/flowmapping/BAFU/BAFU_elementary_to_FEDEFL_final_reviewed_mapping.csv) | [Unmapped CSV](./resources/flowmapping/BAFU/BAFU_to_FEDEFL_v1.4_unmapped_flows.csv) |
-
-The source flow workbooks used to create these files are available in the [flow mapping resources directory](https://github.com/FLCAC-admin/FLCAC-docs/tree/main/docs/resources/flowmapping).
+| openLCA v2.7.1 (openLCA Nexus) | [JSON-LD ZIP](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_flow_mapping.zip) | [Mapping CSV](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_mappings.csv) | [Unmapped CSV](./resources/flowmapping/openLCA/openLCA_v2.7.1_to_FEDEFL_v1.4.0_unmapped_flows.csv) |
+| ecoinvent 3.12 (via openLCA Nexus) | [JSON-LD ZIP](./resources/flowmapping/ecoinvent/ecoinvent_to_FEDEFL_flow_mappings.zip) | [Mapping CSV](./resources/flowmapping/ecoinvent/ecoinvent_3.12_to_FEDEFL_1.4_mapping.csv) | [Unmapped CSV](./resources/flowmapping/ecoinvent/ecoinvent_3.12_to_FEDEFL_1.4_unmapped_flows.csv) |
+| BAFU v1.1 (via openLCA Nexus) | [JSON-LD ZIP](./resources/flowmapping/BAFU/BAFU_to_FEDEFL_flow_mappings.zip) | [Mapping CSV](./resources/flowmapping/BAFU/BAFU_elementary_to_FEDEFL_final_reviewed_mapping.csv) | [Unmapped CSV](./resources/flowmapping/BAFU/BAFU_to_FEDEFL_v1.4_unmapped_flows.csv) |
 
 Before applying a mapping, verify that the source version matches the flow list used by your database. Review unmapped flows and any conversion factors rather than assuming they can be mapped without additional context.
 
