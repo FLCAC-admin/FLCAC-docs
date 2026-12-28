@@ -1,2 +1,15 @@
 # MyST build outputs
 /_build/
+
+# OS metadata
+[Dd]esktop.ini
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+.DS_Store
+._*
+.localized
+
+# Office lock files
+~$*
+
